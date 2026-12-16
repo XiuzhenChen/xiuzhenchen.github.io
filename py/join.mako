@@ -31,7 +31,7 @@
 								<strong>Currently recruiting a talented postdoc to join our team!</strong>
 								</p>
 								<p>
-								We are very excited to have research assistants, students, and postdocs join our team. Please reach out to Suzanne (<a href="mailto:suzanne.chen@nyu.edu">suzanne.chen@nyu.edu</a>) if interested. Unfortunatly we currently cannot host high school students in the lab.
+								We are very excited to have research assistants, students, and postdocs join our team. Please reach out to Suzanne (<a href="mailto:suzanne.chen@nyu.edu">suzanne.chen@nyu.edu</a>) if interested. Unfortunately we currently cannot host high school students in the lab.
 								</p>
 								<br>
 								<div class="12u$ 12u$(medium)">
